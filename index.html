@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Marketing Agency</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#f7f7f5;
+  --text:#111;
+  --muted:#6b6b6b;
+  --accent:#f4c430;
+  --card:#ffffff;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.6;}
+.container{width:90%;max-width:1200px;margin:auto;}
+section{padding:100px 0;}
+
+/* NAVBAR */
+.nav-wrapper{position:sticky;top:20px;z-index:1000;display:flex;justify-content:center;}
+.navbar{
+  background:#000;color:#fff;padding:12px 24px;border-radius:999px;
+  display:flex;align-items:center;justify-content:space-between;
+  width:100%;max-width:1100px;box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+.logo{font-weight:700;font-size:18px;}
+.nav-links{display:flex;gap:30px;align-items:center;}
+.nav-links a{text-decoration:none;color:#ddd;font-weight:500;transition:.3s;}
+.nav-links a:hover{color:#fff;}
+
+.btn{
+  background:var(--accent);color:#000;padding:12px 24px;border-radius:999px;
+  font-weight:600;text-decoration:none;transition:.3s;display:inline-flex;align-items:center;
+}
+.btn:hover{transform:translateY(-3px) scale(1.05);box-shadow:0 12px 25px rgba(0,0,0,0.15);}
+
+/* HERO */
+.hero{text-align:center;padding-top:140px;}
+.hero h1{font-size:clamp(2.5rem,5vw,4.5rem);font-weight:800;line-height:1.1;margin-bottom:20px;}
+.hero p{max-width:650px;margin:0 auto 25px;color:var(--muted);}
+.catchy-line{font-weight:600;margin-bottom:40px;font-size:1.1rem;}
+
+/* GRID */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;}
+.tags{display:flex;flex-wrap:wrap;gap:15px;}
+.tag{
+  padding:10px 20px;border-radius:999px;border:1px solid #ddd;background:#fff;
+  font-weight:500;transition:.3s;
+}
+.tag:hover{background:#000;color:#fff;transform:translateY(-3px);}
+
+/* CARDS */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.card{
+  background:#fff;padding:30px;border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.05);transition:.3s;
+}
+.card:hover{transform:translateY(-5px);}
+.card.dark{background:#000;color:#fff;}
+.card h3{font-size:2rem;margin-bottom:10px;}
+
+/* ABOUT */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+.about h2{font-size:2.2rem;margin-bottom:20px;}
+.about p{color:var(--muted);margin-bottom:20px;}
+.about-box{
+  background:#fff;padding:30px;border-radius:20px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.05);
+}
+
+/* WHY US */
+.why{text-align:center;}
+.why h2{font-size:2.2rem;margin-bottom:50px;}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;}
+.why-item{
+  background:#fff;padding:30px;border-radius:20px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.05);transition:.3s;
+}
+.why-item:hover{transform:translateY(-6px);}
+.why-item h4{margin-bottom:15px;}
+
+/* STRATEGY */
+.strategy{text-align:center;}
+.strategy h2{font-size:2.2rem;margin-bottom:40px;}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;}
+.step{
+  background:#fff;padding:30px;border-radius:20px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.05);transition:.3s;
+}
+.step:hover{transform:translateY(-6px);}
+
+/* CONTACT */
+.contact{
+  text-align:center;background:#000;color:#fff;border-radius:30px;padding:80px 30px;
+}
+.contact h2{font-size:2.2rem;margin-bottom:20px;}
+.contact p{color:#ccc;margin-bottom:30px;}
+.contact-details{display:flex;justify-content:center;gap:40px;flex-wrap:wrap;}
+
+/* FADE */
+.fade-in{opacity:0;transform:translateY(40px);transition:.8s;}
+.fade-in.show{opacity:1;transform:translateY(0);}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .grid,.cards,.steps,.why-grid,.about{grid-template-columns:1fr;}
+  .nav-links{display:none;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="nav-wrapper fade-in">
+  <div class="navbar">
+    <div class="logo">ContentMela</div>
+    <div class="nav-links">
+      <a href="#why">Why Us</a>
+      <a href="#about">About Us</a>
+      <a href="#">Portfolio</a>
+    </div>
+    <a href="#" class="btn">Book a Call →</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero container fade-in">
+  <h1>We drive growth<br>to your business ↗</h1>
+  <p>Unlock your brand's potential with our proven marketing expertise.</p>
+  <div class="catchy-line">🚀 From visibility to profitability — we turn clicks into customers.</div>
+  <a href="#" class="btn">Start Growing Today</a>
+</section>
+
+<!-- ABOUT US -->
+<section id="about" class="container about fade-in">
+  <div>
+    <h2>About Us</h2>
+    <p>
+      We are a performance-driven marketing agency focused on delivering measurable results.
+      Our team blends strategy, creativity, and data to help brands scale faster and smarter.
+    </p>
+    <p>
+      With experience across startups and growing businesses, we build systems that attract,
+      convert, and retain customers — not just campaigns.
+    </p>
+  </div>
+  <div class="about-box">
+    <h3>Our Mission</h3>
+    <p>To empower ambitious brands with digital strategies that create sustainable growth and long-term impact.</p>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why" class="why container fade-in">
+  <h2>Why Choose Us</h2>
+  <div class="why-grid">
+    <div class="why-item">
+      <h4>⚡ Fast Execution</h4>
+      <p>We move quickly from strategy to implementation without compromising quality.</p>
+    </div>
+    <div class="why-item">
+      <h4>📊 Data-Driven</h4>
+      <p>Every decision is backed by analytics, ensuring predictable and scalable growth.</p>
+    </div>
+    <div class="why-item">
+      <h4>🎯 ROI Focused</h4>
+      <p>We prioritize performance and revenue impact over vanity metrics.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="container fade-in">
+  <div class="grid">
+    <div>
+      <h2>Services</h2>
+      <div class="tags">
+        <div class="tag">Web Design</div>
+        <div class="tag">Social Media</div>
+        <div class="tag">Marketing</div>
+        <div class="tag">Paid Ads</div>
+        <div class="tag">Branding</div>
+        <div class="tag">Content Creation</div>
+      </div>
+    </div>
+    <div class="cards">
+      <div class="card dark">
+        <h3>1.2M+</h3>
+        <p>Users interacted with websites built by us.</p>
+      </div>
+      <div class="card">
+        <h3>$3M</h3>
+        <p>Funding raised by startups we've supported.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRATEGY -->
+<section class="strategy container fade-in">
+  <h2>Our Growth Strategy</h2>
+  <div class="steps">
+    <div class="step">
+      <h4>1️⃣ Research & Positioning</h4>
+      <p>Deep market research and competitive positioning to create a strong foundation.</p>
+    </div>
+    <div class="step">
+      <h4>2️⃣ Conversion Systems</h4>
+      <p>We build high-converting funnels, landing pages, and campaigns.</p>
+    </div>
+    <div class="step">
+      <h4>3️⃣ Scale & Optimize</h4>
+      <p>Continuous testing and scaling to maximize ROI and long-term growth.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="container fade-in">
+  <div class="contact">
+    <h2>Let’s Build Something Great Together</h2>
+    <p>Ready to accelerate your growth? Reach out and let’s discuss your vision.</p>
+    <div class="contact-details">
+      <div>📧 hello@brandname.com</div>
+      <div>📞 +91 98765 43210</div>
+      <div>📍 New Delhi, India</div>
+    </div>
+    <br>
+    <a href="#" class="btn">Book a Free Strategy Call</a>
+  </div>
+</section>
+
+<script>
+const faders=document.querySelectorAll('.fade-in');
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add('show');}
+  });
+},{threshold:0.2});
+faders.forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>
